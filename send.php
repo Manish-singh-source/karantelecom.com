@@ -8,6 +8,8 @@ $fname = trim($_POST['fname']);
 $lname = trim($_POST['lname']);
 $email = trim($_POST['email']);
 $contact = trim($_POST['phone']);
+$know = trim($_POST['know']);
+$city = trim($_POST['city']);
 $message = trim($_POST['message']);
 $hidden_field = trim($_POST['hidden_field']); // Honeypot field
 
@@ -173,6 +175,30 @@ $htmlbody = '
                                                                                     <td valign="middle" align="left">
                                                                                         <font style="font-size: 12px" color="#333333" face="Arial, Helvetica, sans-serif">
                                                                                             ' . htmlspecialchars($email) . '
+                                                                                        </font>
+                                                                                    </td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td valign="top" align="left">
+                                                                                        <font style="font-size: 12px" color="#333333" face="Arial, Helvetica, sans-serif">
+                                                                                            <strong>How did you come to know about us :</strong>
+                                                                                        </font>
+                                                                                    </td>
+                                                                                    <td valign="middle" align="left">
+                                                                                        <font style="font-size: 12px" color="#333333" face="Arial, Helvetica, sans-serif">
+                                                                                            ' . htmlspecialchars($know) . '
+                                                                                        </font>
+                                                                                    </td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td valign="top" align="left">
+                                                                                        <font style="font-size: 12px" color="#333333" face="Arial, Helvetica, sans-serif">
+                                                                                            <strong>City :</strong>
+                                                                                        </font>
+                                                                                    </td>
+                                                                                    <td valign="middle" align="left">
+                                                                                        <font style="font-size: 12px" color="#333333" face="Arial, Helvetica, sans-serif">
+                                                                                            ' . htmlspecialchars($city) . '
                                                                                         </font>
                                                                                     </td>
                                                                                 </tr>

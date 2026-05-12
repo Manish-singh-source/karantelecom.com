@@ -44,7 +44,7 @@ include('layouts/header.php'); ?>
                         <div class="">
                             <div class="contact-form">
                                 <form action="send1" method="POST" data-toggle="validator" class="wow fadeInUp" data-wow-delay="0.2s">
-                                    <div class="row d-flex justify-content-center">
+                                    <div class="row d-flex justify-content-start">
                                         <div class="form-group col-md-4 mb-4">
                                             <input type="text" name="fullname" class="form-control" id="fullname" placeholder="Full Name" required>
                                             <div class="help-block with-errors"></div>
@@ -130,6 +130,21 @@ include('layouts/header.php'); ?>
                                                 <option value="Wireless Meeting Room Solutions">Wireless Meeting Room Solutions</option>
                                                 <option value="Audio/Video Conferencing Solutions">Audio/Video Conferencing Solutions</option>
                                             </select>
+                                        </div>
+
+                                        <div class="form-group col-md-4 mb-4">
+                                            <select name="know" class="form-control" id="know">
+                                                <option value="" disabled selected>How did you come to know about us?</option>
+                                                <option value="Google">Google</option>
+                                                <option value="Social Media">Social Media</option>
+                                                <option value="Referred">Referred</option>
+                                                <option value="Other">Other</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="form-group col-md-4 mb-4">
+                                            <input type="text" name="city" class="form-control" id="city" placeholder="City" required>
+                                            <div class="help-block with-errors"></div>
                                         </div>
 
                                         <div class="form-group col-md-12 mb-5">

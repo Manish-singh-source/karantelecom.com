@@ -128,6 +128,21 @@ include('layouts/header.php'); ?>
                                         <div class="help-block with-errors"></div>
                                     </div>
 
+                                    <div class="form-group col-md-6 mb-4">
+                                        <select name="know" class="form-control" id="know">
+                                            <option value="" disabled selected>How did you come to know about us?</option>
+                                            <option value="Google">Google</option>
+                                            <option value="Social Media">Social Media</option>
+                                            <option value="Referred">Referred</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group col-md-6 mb-4">
+                                        <input type="text" name="city" class="form-control" id="city" placeholder="City" required>
+                                        <div class="help-block with-errors"></div>
+                                    </div>
+
                                     <div class="form-group col-md-12 mb-4">
                                         <textarea name="message" class="form-control" id="message" rows="3" placeholder="Message"></textarea>
                                         <div class="help-block with-errors"></div>
